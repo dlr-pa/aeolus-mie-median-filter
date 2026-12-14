@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aeolus-mie-median-filter"
+version = "1.0.0"
+description = "Median-filter QC scheme for Aeolus L2B Mie-cloudy wind results"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { file = "LICENSE" }
+authors = [
+    { name = "Oliver Lux", email = "oliver.lux@dlr.de" },
+]
+keywords = [
+    "Aeolus",
+    "L2B",
+    "median filter",
+    "quality control",
+    "wind",
+    "outlier detection",
+    "CODA",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Atmospheric Science",
+]
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "xarray>=2023.1",
+    "pyproj>=3.4",
+    "matplotlib>=3.7",
+    "pandas>=2.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[tool.setuptools.packages.find]
+include = ["aeolus_mie_median_filter*"]
