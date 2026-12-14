@@ -101,7 +101,7 @@ outlier_mask, local_median, neighbors = median_filter_qc(
 | `deviation_threshold` | 8.0     | m s⁻¹  | Max allowed deviation from local median  |
 | `smad_threshold`      | 40.0    | m s⁻¹  | Max allowed local scaled MAD             |
 | `speed_threshold`     | 130.0   | m s⁻¹  | Max allowed absolute wind speed          |
-| `track_scale`         | 25      | -      | Scaling factor of along-track disctance  |
+| `track_scale`         | 25.0    | -      | Scaling factor of along-track disctance  |
 
 ## Combined mask logic
 
