@@ -22,8 +22,8 @@ import numpy as np
 # Allow running from the repo root without installation
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from aeolus_mie_median_filter import median_filter_qc, scaled_mad, load_aeolus_l2b
-from aeolus_mie_median_filter.l2b_io import compute_along_track
+from median_filter import median_filter_qc, scaled_mad, load_aeolus_l2b
+from median_filter.l2b_io import compute_along_track
 
 
 def parse_args() -> argparse.Namespace:
