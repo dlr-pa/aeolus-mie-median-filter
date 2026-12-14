@@ -66,8 +66,7 @@ python examples/run_example.py \
     --k 15 --dev-thr 8.0 --smad-thr 40.0 --speed-thr 130.0 --track-scale 25.0\
     --output diagnostics.png
 
-The script prints a summary table (counts, random error, gross-error
-percentage) and optionally writes a diagnostic PNG plot.
+The script prints a summary table (counts, random error, gross-error percentage).
 
 ## Using the API
 
