@@ -63,7 +63,7 @@ or add the repository root to `PYTHONPATH`.
 
 python examples/run_example.py \
     --l2b AE_RPRO_ALD_U_N_2B_20190914T011647_20190914T033611_0001.DBL \
-    --k 15 --dev-thr 8.0 --smad-thr 40.0 --speed-thr 130.0 \
+    --k 15 --dev-thr 8.0 --smad-thr 40.0 --speed-thr 130.0 --track-scale 25.0\
     --output diagnostics.png
 
 The script prints a summary table (counts, random error, gross-error
@@ -90,6 +90,7 @@ outlier_mask, local_median, neighbors = median_filter_qc(
     deviation_threshold=8.0,
     smad_threshold=40.0,
     speed_threshold=130.0,
+    track_scale=25.0
 )
 
 ## QC parameters (defaults)
@@ -100,6 +101,7 @@ outlier_mask, local_median, neighbors = median_filter_qc(
 | `deviation_threshold` | 8.0     | m s⁻¹  | Max allowed deviation from local median  |
 | `smad_threshold`      | 40.0    | m s⁻¹  | Max allowed local scaled MAD             |
 | `speed_threshold`     | 130.0   | m s⁻¹  | Max allowed absolute wind speed          |
+| `track_scale`         | 25      | -      | Scaling factor of along-track disctance  |
 
 ## Combined mask logic
 
@@ -108,7 +110,7 @@ The "combined" wind set used in the diagnostics is defined as:
 combined = (validity_flag == 1)
         | (QCFlag3 == 128)  AND  NOT outlier_mask
 
-i.e. all originally valid winds **plus** those originally invalid
+i.e. all originally valid winds **plus** those originally invalid with low SNR flag
 (`QCFlag3 = 128`) that survive the median filter.
 
 ## Data provenance
