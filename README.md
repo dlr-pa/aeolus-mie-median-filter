@@ -72,13 +72,13 @@ percentage) and optionally writes a diagnostic PNG plot.
 ## Using the API
 
 import numpy as np
-from aeolus_mie_median_filter import median_filter_qc, scaled_mad, load_aeolus_l2b
+from median_filter import median_filter_qc, scaled_mad, load_aeolus_l2b
 
 # Load an L2B file
 L2B = load_aeolus_l2b("path/to/file.DBL")
 
 # Compute along-track coordinate
-from aeolus_mie_median_filter.l2b_io import compute_along_track
+from median_filter.l2b_io import compute_along_track
 along_track = compute_along_track(L2B["DEMLat"].values, L2B["DEMLon"].values)
 
 # Run the median filter
