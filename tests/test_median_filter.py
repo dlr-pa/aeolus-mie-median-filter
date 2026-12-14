@@ -1,9 +1,9 @@
-"""Unit tests for aeolus_mie_median_filter."""
+"""Unit tests for median_filter."""
 
 import numpy as np
 import pytest
 
-from aeolus_mie_median_filter import median_filter_qc, scaled_mad
+from median_filter import median_filter_qc, scaled_mad
 
 
 class TestScaledMAD:
