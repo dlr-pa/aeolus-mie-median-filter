@@ -136,7 +136,7 @@ aeolus-mie-median-filter/
 ├── requirements-coda.txt
 ├── pyproject.toml
 ├── CITATION.cff
-├── aeolus_mie_median_filter/
+├── median_filter/
 │   ├── __init__.py
 │   ├── median_filter.py
 │   └── l2b_io.py
