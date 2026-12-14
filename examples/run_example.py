@@ -28,7 +28,7 @@ from median_filter.l2b_io import compute_along_track
 
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(
-        description="Run the median-filter QC on an Aeolus L2B file and print diagnostics."
+        description="Run the median-filter QC on an Aeolus L2B file and print output statistics."
     )
     p.add_argument("--l2b", required=True,
                    help="Path to the Aeolus L2B .DBL file")
@@ -45,8 +45,6 @@ def parse_args() -> argparse.Namespace:
                    help="Absolute speed threshold, m/s (default 130.0)")
     p.add_argument("--track-scale", type=float, default=25.0,
                    help="Along-track scaling divisor (default 25.0)")
-    p.add_argument("--output", default=None,
-                   help="Optional path for a diagnostic PNG")
     return p.parse_args()
 
 
