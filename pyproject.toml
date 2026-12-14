@@ -45,4 +45,4 @@ dependencies = [
 dev = ["pytest>=7.0"]
 
 [tool.setuptools.packages.find]
-include = ["aeolus_mie_median_filter*"]
+include = ["median_filter*"]
