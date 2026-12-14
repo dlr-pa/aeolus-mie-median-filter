@@ -1,0 +1,5 @@
+CODA library (not on PyPI – install from source):
+git clone https://github.com/stcorp/coda.git
+
+Aeolus CODA definitions (set CODA_DEFINITION to this directory):
+git clone https://github.com/stcorp/codadef-aeolus.git
