@@ -110,7 +110,7 @@ The "combined" wind set used in the diagnostics is defined as:
 combined = (validity_flag == 1)
         | (QCFlag3 == 128)  AND  NOT outlier_mask
 
-i.e. all originally valid winds **plus** those originally invalid with low SNR flag
+i.e. all originally valid winds **plus** those originally invalid with "low SNR" flag
 (`QCFlag3 = 128`) that survive the median filter.
 
 ## Data provenance
