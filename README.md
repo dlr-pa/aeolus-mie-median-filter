@@ -62,7 +62,7 @@ or add the repository root to `PYTHONPATH`.
 ## Quick start
 
 python examples/run_example.py \
-    --l2b AE_RPRO_ALD_U_N_2B_20190914T011647_20190914T033611_0001.DBL \
+    --l2b AE_OPER_ALD_U_N_2B_20190914T011647_20190914T033611_0005.DBL \
     --k 15 --dev-thr 8.0 --smad-thr 40.0 --speed-thr 130.0 --track-scale 25.0\
     --output diagnostics.png
 
