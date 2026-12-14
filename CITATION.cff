@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "Median-filter QC scheme for Aeolus L2B Mie-cloudy wind results"
+type: software
+authors:
+  - family-names: "Lux"
+    given-names: "Oliver"
+    orcid: "https://orcid.org/0000-0003-1491-0323"
+    affiliation: "German Aerospace Center (DLR), Institute of Atmospheric and Environmental Science"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.XXXXXXX"
+description: >-
+  Median-filter quality-control scheme for Aeolus L2B Mie-cloudy
+  along-track wind results. Flags gross errors using a 2-D
+  nearest-neighbour median filter with three independent criteria
+  (deviation from local median, local scaled MAD, absolute speed).
+  Designed for use in wind-error diagnostics in AMT publications.
+keywords:
+  - "Aeolus"
+  - "L2B"
+  - "median filter"
+  - "quality control"
+  - "wind"
+  - "outlier detection"
+  - "CODA"
+license: "MIT"
+repository-code: "https://gitlab.dlr.de/aeolus-software-repository/aeolus_mie_median_filter"
+url: "https://zenodo.org/records/XXXXXXXX"
+version: "1.0.0"
+date-created: 2026-12-14
