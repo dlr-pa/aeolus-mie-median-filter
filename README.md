@@ -143,7 +143,7 @@ aeolus-mie-median-filter/
 ├── examples/
 │   └── run_example.py
 └── tests/
-    └── test_median_filter.py # Unit tests
+    └── test_median_filter.py
 
 ## License
 
