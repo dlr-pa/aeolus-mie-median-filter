@@ -47,7 +47,7 @@ git clone https://github.com/stcorp/codadef-aeolus.git
 running the script):
 
 export CODA_DEFINITION=/path/to/codadef-aeolus
-# (on Windows)
+### (on Windows)
 set CODA_DEFINITION=D:\path\to\codadef-aeolus
 
 Alternatively, use an existing conda environment where both are already
