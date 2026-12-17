@@ -167,7 +167,7 @@ i.e. all originally valid winds **plus** those originally invalid with the "low 
 
 ## Running the tests
 
-```bash
+```python
 pip install pytest
 python -m pytest tests/ -v
 ```
