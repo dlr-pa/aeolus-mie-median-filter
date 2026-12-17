@@ -48,7 +48,7 @@ The implementation in this package reflects refinements made since that submissi
 - Python ≥ 3.9
 - [CODA](https://github.com/stcorp/coda) (Community Data Access) library
 - [Aeolus CODA definitions](https://github.com/stcorp/codadef-aeolus/)
-- An [Aeolus L2B] `.DBL` file (Baseline 16) (https://earth.esa.int/eogateway/catalog/aeolus-baseline-16-products)
+- An Aeolus L2B `.DBL` file (Baseline 16) (https://earth.esa.int/eogateway/catalog/aeolus-baseline-16-products)
 
 See `requirements.txt` for the full pip-installable dependency list.
 
