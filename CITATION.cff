@@ -9,7 +9,7 @@ authors:
     affiliation: "German Aerospace Center (DLR), Institute of Atmospheric and Environmental Science"
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.XXXXXXX"
+    value: "10.5281/zenodo.25517686"
 description: >-
   Median-filter quality-control scheme for Aeolus L2B Mie-cloudy
   along-track wind results. Flags gross errors using a 2-D
@@ -18,14 +18,12 @@ description: >-
   Designed for use in wind-error diagnostics in AMT publications.
 keywords:
   - "Aeolus"
-  - "L2B"
+  - "Doppler wind lidar"
+  - "wind observations"
   - "median filter"
   - "quality control"
-  - "wind"
-  - "outlier detection"
-  - "CODA"
 license: "MIT"
 repository-code: "https://gitlab.dlr.de/aeolus-software-repository/aeolus_mie_median_filter"
-url: "https://zenodo.org/records/XXXXXXXX"
-version: "1.0.0"
+url: "https://doi.org/10.5281/zenodo.25517686"
+version: "1.0"
 date-created: 2026-12-14
