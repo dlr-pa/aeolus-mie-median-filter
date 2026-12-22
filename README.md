@@ -205,8 +205,8 @@ MIT – see [LICENSE](LICENSE).
 If you use this code in a publication, please cite:
 
 > Lux, O.: *Median-filter QC scheme for Aeolus L2B Mie-cloudy wind
-> results*, version 1.0.0, Zenodo,
-> https://doi.org/10.5281/zenodo.XXXXXXX, 2026.
+> results*, version 1.0, Zenodo,
+> https://doi.org/10.5281/zenodo.25517686, 2026.
 
 ## Author
 
