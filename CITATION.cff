@@ -2,16 +2,16 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it using the metadata below."
 title: "Median-filter QC scheme for Aeolus L2B Mie-cloudy wind results"
 type: software
-authors:
-  - family-names: "Lux"
-    given-names: "Oliver"
-    orcid: "https://orcid.org/0000-0003-1491-0323"
-    affiliation: "German Aerospace Center (DLR), Institute of Atmospheric Physics"
+author:
+  - family-name: "Lux"
+  - given-name: "Oliver"
+  - orcid: "https://orcid.org/0000-0003-1491-0323"
+  - affiliation: "German Aerospace Center (DLR), Institute of Atmospheric Physics"
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.25517686"
-description: >-
-  2-D nearest-neighbour median filter for recovering Aeolus Mie-cloudy
+  - value: "10.5281/zenodo.25517686"
+description:
+  - 2-D nearest-neighbour median filter for recovering Aeolus Mie-cloudy
   wind results flagged as invalid in the Level-2B product (Baseline 16).
 keywords:
   - "Aeolus"
