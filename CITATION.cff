@@ -6,16 +6,13 @@ authors:
   - family-names: "Lux"
     given-names: "Oliver"
     orcid: "https://orcid.org/0000-0003-1491-0323"
-    affiliation: "German Aerospace Center (DLR), Institute of Atmospheric and Environmental Science"
+    affiliation: "German Aerospace Center (DLR), Institute of Atmospheric Physics"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.25517686"
 description: >-
-  Median-filter quality-control scheme for Aeolus L2B Mie-cloudy
-  along-track wind results. Flags gross errors using a 2-D
-  nearest-neighbour median filter with three independent criteria
-  (deviation from local median, local scaled MAD, absolute speed).
-  Designed for use in wind-error diagnostics in AMT publications.
+  2-D nearest-neighbour median filter for recovering Aeolus Mie-cloudy
+  wind results flagged as invalid in the Level-2B product (Baseline 16).
 keywords:
   - "Aeolus"
   - "Doppler wind lidar"
@@ -23,7 +20,7 @@ keywords:
   - "median filter"
   - "quality control"
 license: "MIT"
-repository-code: "https://gitlab.dlr.de/aeolus-software-repository/aeolus_mie_median_filter"
+repository-code: "https://gitlab.dlr.de/lux_ol/aeolus_mie_median_filter"
 url: "https://doi.org/10.5281/zenodo.25517686"
 version: "1.0"
 date-created: 2026-12-14
